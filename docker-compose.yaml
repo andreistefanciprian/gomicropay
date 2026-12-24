@@ -115,7 +115,7 @@ services:
         condition: service_healthy
 
   broker:
-    image: apache/kafka:latest@sha256:3f7b939115cd4872e9cee9369d80bd69712fde55f9902f46d793f64848dedc75
+    image: apache/kafka:latest@sha256:833b867a9585a141da455dc2b57431c65cbccb27f11c91f694444cca9f777e0f
     hostname: broker
     container_name: broker
     ports:
